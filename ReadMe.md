@@ -1,4 +1,4 @@
-# Tarea 11 Diego Currás
+# Tarea 13 Diego Currás
 
 ## Ejercicio 1 Tienda Vigo
 
@@ -82,53 +82,55 @@ En esta captura, se puede apreciar la entrega parcial, siendo este el pedido WH/
 PASO 3
 
 Se crea el borrador con 2 unidades
-![](/2capturas/e4Paso3Borrador.png)
+![](/2capturas/CORR4_Paso3.png)
+
+
 
 Paso 4 
 
-NO ME DEJA REALIZAR LA FACTURA DE WH/OUT/00002
+Se muestran 2 entregas 3 demandas
+![](/2capturas/CORRECCIONE4_Pedido_2entrega_3demanda.png)
 
-Me aparece elnúmero de serie HW001-H0003 en ved de HW001-0003 y no me deja cambiarlo de ninguna manera, tampoco me aparece ninguna forma de entregar, ni facturarlo ni cobrarlo.
-Literalmente no me deja hacer nada.
-![](/2capturas/e4ErrorFactura2.png)
+BORRADOR Factura 0180
+![](/2capturas/CORR4_Paso4.png)
+Factura 0180
+![](/2capturas/CORR4_Paso4_Pedido%202.png)
 
-
-WH/OUT
-![](/2capturas/e4WHOUTS.png)
-
-Captura facturas o lo que sean F2026-0107 y F2026-0108
-![](/2capturas/e4Paso3Borrador.png)
-
-Capturas trazabilidad
+Se muesta todo facturado una vez hecha la última factura.
+![](/2capturas/CORR4_Paso4FIN.png)
 
 
-Captura STOCK
-![](/2capturas/e4Stock.png)
+Paso 5 Capturas trazabilidad
+
+Trazabilidad 0003
+![](/2capturas/CORR4_Paso5_Producto3.png)
+
+Trazabilidad 0001
+![](/2capturas/CORR4_Paso5_P1.png)
+
 
 
 
 ## EJERCICIO 5. TRASLADOS.
 
-capturas de los dos traslados internos hechos (el de 5 unidades,
+Capturas de los dos traslados internos hechos (el de 5 unidades,
 con el mensaje de la entrega parcial en el historial, y el de 3) y del informe de existencias
 agrupado por ubicación.
 
 
 
-Paso 1
-![](/2capturas/e5Paso1.png)
+Captura primer traslado
+![](/2capturas/C_E5_Paso2.png)
+
+Captura segundo traslado, el de 3
+![](/2capturas/C_E5_Paso2FIN.png)
 
 
-Paso 2
-La anterior captura queda con 5 unidades y hacemos lo sigueinte
-![](/2capturas/e5Paso2.png)
+Check de Inventario Almacen Central
+![](/2capturas/C_E5_Paso3AlmacenCentral.png)
 
-Paso 3
-Acabo de hacer exactamente lo que se pedía y no muestra lo qeu se dice en el enunciado
-![](/2capturas/e5Paso3.png)
-![](/2capturas/e5Paso32.png)
-
-![](/2capturas/cualqueir%20cosa%20e5.png)
+Check de Inventario TIE
+![](/2capturas/C_E5_Paso3TIE.png)
 
 ## EJERCICIO 6. VARIANTES. 
 capturas del atributo, de la pestaña de atributos del producto,
@@ -143,6 +145,9 @@ de la lista de variantes y del presupuesto con las dos líneas y sus precios.
 ### Paso 3
 ![](/2capturas/e6Paso3.png)
 
+
+## Backup
+![](/backup/sxe_db_real_2026-12-13_19-40-18.zip)
 
 ## Incidencias
  Fecha | Explicación | Problema | Solución |
